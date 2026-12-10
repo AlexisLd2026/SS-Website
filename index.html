@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catalogue officiel des applications Android et Windows développées par AlexisLd2026 (AL — Software-Solutions).">
+  <title>AL — Software-Solutions | Applications & Outils</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge">AL</span>
+        <div>
+          <h1>Software-Solutions</h1>
+          <p class="subtitle">Applications pratiques, rapides et fonctionnant hors-ligne</p>
+        </div>
+      </div>
+      <button id="theme-toggle" class="btn-icon" aria-label="Activer le thème sombre" title="Passer au thème sombre">
+        🌙
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar" aria-label="Filtres et recherche">
+      <input type="search" id="search-input" placeholder="Rechercher une application (ex. QuickDial, USSD, facture...)" aria-label="Rechercher une application">
+      <div class="filter-group" role="group" aria-label="Filtrer par plateforme">
+        <button class="filter-btn active" data-filter="all">Toutes</button>
+        <button class="filter-btn" data-filter="android">Android</button>
+        <button class="filter-btn" data-filter="windows">Windows</button>
+      </div>
+    </section>
+
+    <section class="apps-grid" id="apps-grid">
+      <!-- Application 1 : QuickDial-237 -->
+      <article class="app-card" data-platform="android" data-keywords="quickdial 237 cameroun ussd mtn orange camtel urgence android">
+        <div class="app-card-header">
+          <div class="app-icon">📱</div>
+          <div>
+            <h2>QuickDial-237</h2>
+            <span class="badge badge-android">Android • APK</span>
+            <span class="badge badge-offline">100 % Hors-ligne</span>
+          </div>
+        </div>
+        <p class="app-desc">
+          Répertoire complet des numéros courts des opérateurs au Cameroun (MTN, Orange, Camtel, Nexttel), numéros d'urgence et codes secrets universels Android.
+        </p>
+        <div class="app-actions">
+          <a href="https://github.com/AlexisLd2026/QuickDial-237/releases/latest/download/QuickDial-237.apk" class="btn btn-primary">
+            ⬇ Télécharger l'APK
+          </a>
+          <a href="apps/quickdial-237.html" class="btn btn-secondary">
+            Détails & Guide
+          </a>
+        </div>
+      </article>
+
+      <!-- Modèle pour une future application (dupliquer ce bloc <article> pour ajouter une app) -->
+      <article class="app-card app-upcoming" data-platform="windows" data-keywords="prochainement windows logiciel gestion">
+        <div class="app-card-header">
+          <div class="app-icon">💻</div>
+          <div>
+            <h2>Prochaines applications</h2>
+            <span class="badge badge-windows">Windows / Android</span>
+            <span class="badge badge-soon">En préparation</span>
+          </div>
+        </div>
+        <p class="app-desc">
+          De nouveaux outils utilitaires et logiciels de gestion conçus pour fonctionner sans connexion internet seront publiés ici prochainement.
+        </p>
+        <div class="app-actions">
+          <a href="https://github.com/AlexisLd2026" target="_blank" rel="noopener" class="btn btn-secondary">
+            Voir le profil GitHub
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <p id="no-results" class="no-results" hidden>Aucune application ne correspond à votre recherche.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> <strong>AlexisLd2026</strong> — AL • Software-Solutions. Hébergé sur GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
